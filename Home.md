@@ -22,3 +22,11 @@ The _Do not ask me again_ option tells the plugin not to show this popup again a
 The information is stored in a file called _org.archicontribs.database_ in the Archi folder. Please be aware that **this file is unencrypted** and that your database password will be readable by everybody.
 
 Should you selected the _Do not ask me again_ option and want to see the popup again, you may edit the _org.archicontribs.database_ file and either remove the line _doNotAskAgain=true_ either change the value to _false_.
+
+# Selecting model to import
+Once connected to the database, a windows shows up and list the models found in the database:
+![import_model](https://cloud.githubusercontent.com/assets/9281982/15134832/f514a696-166f-11e6-8a51-ced5f2c7d4ea.jpg)
+
+When a model is selected in the list, the model versions are updated. When a version is selected, the name, relase note, owner and purpose are updated.
+
+It is possible to filter the models listed. The filter is case insensitive and use SQL wildcard character ('%').
