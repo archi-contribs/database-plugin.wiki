@@ -14,6 +14,7 @@ At the moment, the following databases drivers are included:
 * MySQL
 * Oracle
 * PostGreSQL
+* SQLite
 
 The _Remember_ option allows to memorize the information provided. Next time the plugin is used, the values will be automatically filled-in.
 
