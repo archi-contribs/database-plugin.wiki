@@ -26,19 +26,23 @@ Should you selected the _Do not ask me again_ option and want to see the popup a
 
 # Import a model
 Once connected to the database, a windows shows up and list the models found in the database:
-![import_model](https://cloud.githubusercontent.com/assets/9281982/15134832/f514a696-166f-11e6-8a51-ced5f2c7d4ea.jpg)
+
+![import_model](https://cloud.githubusercontent.com/assets/9281982/15307663/8d6609d4-1bd5-11e6-88f9-773bd1977a8a.jpg)
 
 When a model is selected in the list, the model versions are updated. When a version is selected, the name, relase note, owner and purpose are updated.
 
 It is possible to filter the models listed. The filter is case insensitive and use SQL wildcard character ('%').
 
-At the moment, each model will be imported in a separate Archi model. Thus, it is not (yet) possible to create relations between them.
+the _import mode_ let you choose how your model will be imported:
+* _Shared_: in this mode, it is possible to import several models (one after the other) inside a shared container, each of them being located into a separate folder.
+* _Standalone_: in this mode, each model is imported into a separate Archi model.
 
 # Export a model
 Exporting a model to the database allows to store all its components (well not really all of them at the moment) in the database rather that in a XML file.
-![export_model](https://cloud.githubusercontent.com/assets/9281982/15135005/ce1f6c86-1671-11e6-9d5e-66f2310f5e2d.jpg)
 
-The window lists all the models already stored in the database.
+![export_model](https://cloud.githubusercontent.com/assets/9281982/15307680/b9481baa-1bd5-11e6-96dc-54f9e4891390.jpg)
+
+The window lists the model selected when in _standalone_ mode, or all the models inside the shared container.
 
 The fields are filled in with information retrieve from the Archi model, but it is possible to change all of them. It is even possible to rename the model (as long the ID remains the same).
 
