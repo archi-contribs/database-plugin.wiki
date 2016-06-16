@@ -49,3 +49,7 @@ The fields are filled in with information retrieve from the Archi model, but it 
 Changing the ID allows to duplicate the model to a new one. The ID may be customized and must only contain alphanum characters.
 
 It is of course possible to export a model that has not be imported first.
+
+# Progressbar
+During the import and the export process, a statistics popup showsup with a progress bar, which is especially usefull in case of big models that take some time to import or export.
+![import](https://cloud.githubusercontent.com/assets/9281982/16133775/e755ea0c-3419-11e6-8343-b48c0a968769.png)
