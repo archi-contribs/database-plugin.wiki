@@ -53,9 +53,3 @@ It is of course possible to export a model that has not be imported first.
 # Progress bar
 During the import and the export process, a statistics window shows up with a progress bar, which is especially usefull in case of big models that take some time to import or export.
 ![import](https://cloud.githubusercontent.com/assets/9281982/16133775/e755ea0c-3419-11e6-8343-b48c0a968769.png)
-
-# FAQ
-## Cannot import models from database since version 0.10b
-A change in the ID format occured in release 0.10b. An update should be done in the database to convert some ID from the old to the new format.
-The following request should be run on your database:
-> update diagrammodelarchimateobject set archimateelementid = regexp_replace(archimateelementid,'(.*)-([^-]+)-([^-]+)', '\1;\2;\3')
