@@ -1,6 +1,8 @@
 # Archi plugin
 The plugin consists or the _**org.archicontribs.database_xx.jar**_ file that must be downloaded and copied into the Archi's _**plugins**_ folder.
 
+The Archi's plugins folder is usually _C:\Program Files\Archi\plugins_ on 32bit Windows or _C:\Program Files (x86)\Archi\plugins_ on 64bit Windows.
+
 Once you restart Archi, you should be able to see new import and export menus:
 ![import_menu](https://cloud.githubusercontent.com/assets/9281982/15134539/680de110-166d-11e6-9ce5-353160397f0c.jpg)
 
