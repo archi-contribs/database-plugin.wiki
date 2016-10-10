@@ -1,0 +1,23 @@
+# Archi plugin
+The plugin consists or the _**org.archicontribs.database_vx.jar**_ file that must be downloaded and copied into the Archi's _**plugins**_ folder.
+
+Once you restart Archi, you should be able to see new import and export menus:
+![import_menu](https://cloud.githubusercontent.com/assets/9281982/15134539/680de110-166d-11e6-9ce5-353160397f0c.jpg)
+
+# Archi patch
+If your Archi version is 3.3.1 or older, you alo need copy the _**com.archimatetool.editor.jar**_ file into the _**plugins/com.archimatetool.editor_3.3.1.201510051010**_ folder.
+
+This patch allows the plugin to access images. Without this patch, it can't import nor export images.
+
+This patch is not necessary if you are using Archi version 3.3.2 or earlier as it has been included in those releases.
+
+# Database
+The plugins requires a database connection to store the models.
+
+We provide scripts able to create the database structure for all the relational database brands managed by the plugin :
+* MySQL
+* Oracle
+* PostGreSQL
+* SQLite
+
+The plugin is also able to handle a graph database (Neo4j) but this database does not need to be initialized.
