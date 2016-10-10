@@ -1,4 +1,3 @@
-# Progress bar
 A progress window may be shown up, depending on preferences, during the import and the export of models, each one in its own tab.
 ![import](https://cloud.githubusercontent.com/assets/9281982/16133775/e755ea0c-3419-11e6-8343-b48c0a968769.png)
 
