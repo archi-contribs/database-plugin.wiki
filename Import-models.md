@@ -1,4 +1,3 @@
-# Import a model
 Once connected to the database, a windows shows up and list the models found in the database:
 
 ![import_model](https://cloud.githubusercontent.com/assets/9281982/15307663/8d6609d4-1bd5-11e6-88f9-773bd1977a8a.jpg)
