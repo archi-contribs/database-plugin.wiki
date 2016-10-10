@@ -1,4 +1,3 @@
-# Export models
 Exporting a model to the database allows to store all its components (well not really all of them at the moment) in the database rather that in a XML file.
 
 ![export_model](https://cloud.githubusercontent.com/assets/9281982/15307680/b9481baa-1bd5-11e6-96dc-54f9e4891390.jpg)
