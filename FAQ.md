@@ -148,17 +148,17 @@ The following requests must be run against your database:
 
 ### Optional changes
 Columns storing user entered data have been changed from **_VARCHAR_** type to **_TEXT_** type to store them outside the tables. This is specifically useful for MySQL to bybass its limitation of 64k bytes per row (21k characters in UTF8):
->archimateelementname
->content
->documentation
->hinttitle
->hintcontent
->name
->notes
->purpose
->targetconnections
->text
->value
+* archimateelementname
+* content
+* documentation
+* hinttitle
+* hintcontent
+* name
+* notes
+* purpose
+* targetconnections
+* text
+* value
 
 The following requests may be run against your database:
 >ALTER TABLE archimatediagrammodel MODIFY documentation TEXT;
