@@ -118,33 +118,33 @@ The following requests must be run against your database:
 >
 >ALTER TABLE sketchmodelsticky MODIFY parent VARCHAR(100) NOT NULL;
 >***
->UPDATE canvasmodelblock set parent = CONCAT(parent,';',model,';',version);
+>UPDATE canvasmodelblock SET parent = CONCAT(parent,';',model,';',version);
 >
->update canvasmodelimage set parent = CONCAT(parent,';',model,';',version);
+>UPDATE canvasmodelimage SET parent = CONCAT(parent,';',model,';',version);
 >
->update canvasmodelsticky set parent = CONCAT(parent,';',model,';',version);
+>UPDATE canvasmodelsticky SET parent = CONCAT(parent,';',model,';',version);
 >
->update connection set parent = CONCAT(parent,';',model,';',version);
+>UPDATE connection SET parent = CONCAT(parent,';',model,';',version);
 >
->update connection set relationship = CONCAT(relationship,';',model,';',version);
+>UPDATE connection SET relationship = CONCAT(relationship,';',model,';',version);
 >
->update connection set source = CONCAT(source,';',model,';',version);
+>UPDATE connection SET source = CONCAT(source,';',model,';',version);
 >
->update connection set target = CONCAT(target,';',model,';',version);
+>UPDATE connection SET target = CONCAT(target,';',model,';',version);
 >
->update diagrammodelarchimateobject set archimateelementid = CONCAT(archimateelementid,';',model,';',version);
+>UPDATE diagrammodelarchimateobject SET archimateelementid = CONCAT(archimateelementid,';',model,';',version);
 >
->update diagrammodelarchimateobject set parent = CONCAT(parent,';',model,';',version);
+>UPDATE diagrammodelarchimateobject SET parent = CONCAT(parent,';',model,';',version);
 >
->update diagrammodelreference set parent = CONCAT(parent,';',model,';',version);
+>UPDATE diagrammodelreference SET parent = CONCAT(parent,';',model,';',version);
 >
->update relationship set source = CONCAT(source,';',model,';',version);
+>UPDATE relationship SET source = CONCAT(source,';',model,';',version);
 >
->update relationship set target = CONCAT(target,';',model,';',version);
+>UPDATE relationship SET target = CONCAT(target,';',model,';',version);
 >
->update sketchmodelactor set parent = CONCAT(parent,';',model,';',version);
+>UPDATE sketchmodelactor SET parent = CONCAT(parent,';',model,';',version);
 >
->update sketchmodelsticky set parent = CONCAT(parent,';',model,';',version);
+>UPDATE sketchmodelsticky SET parent = CONCAT(parent,';',model,';',version);
 
 ### Optional changes
 Columns storing user entered data have been changed from **_VARCHAR_** type to **_TEXT_** type to store them outside the tables. This is specifically useful for MySQL to bybass its limitation of 64k bytes per row (21k characters in UTF8):
