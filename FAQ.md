@@ -117,3 +117,8 @@ The following requests may be run against your database:
 
 Some other VARCHAR columns have been resized like font, fontcolor, linecolor, ...
 ***
+## 3. Migrate models from Archi 3 to Archi 4
+1. Open your model with Archi 3 and export it to a database configured with Archi 3 datamodel.
+2. Run Archi 4 and import your model from the Archi 3 database.
+
+Please note that the Archi 4 plugin can import models from an Archi 3 database but cannot export to it.
