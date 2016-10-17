@@ -161,8 +161,6 @@ The following requests must be run against your database:
 >
 >UPDATE connection SET target = CONCAT(target,';',model,';',version);
 >
->UPDATE diagrammodelarchimateobject SET archimateelementid = CONCAT(archimateelementid,';',model,';',version);
->
 >UPDATE diagrammodelarchimateobject SET parent = CONCAT(parent,';',model,';',version);
 >
 >UPDATE diagrammodelreference SET parent = CONCAT(parent,';',model,';',version);
