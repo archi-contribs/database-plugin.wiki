@@ -63,7 +63,7 @@ The following requests must be run against your database:
 >
 >ALTER TABLE archimateelement MODIFY model VARCHAR(32) NOT NULL;
 >
->ALTER TABLE bendpoint MODIFY id VARCHAR(50) NOT NULL;
+>ALTER TABLE bendpoint MODIFY parent VARCHAR(50) NOT NULL;
 >
 >ALTER TABLE bendpoint MODIFY model VARCHAR(32) NOT NULL;
 >
@@ -87,8 +87,6 @@ The following requests must be run against your database:
 >
 >ALTER TABLE canvasmodelsticky MODIFY model VARCHAR(32) NOT NULL;
 >
->ALTER TABLE connection MODIFY archimateelementid VARCHAR(50) NOT NULL;
->
 >ALTER TABLE connection MODIFY id VARCHAR(50) NOT NULL;
 >
 >ALTER TABLE connection MODIFY model VARCHAR(32) NOT NULL;
@@ -106,6 +104,8 @@ The following requests must be run against your database:
 >ALTER TABLE diagrammodelarchimateobject MODIFY model VARCHAR(32) NOT NULL;
 >
 >ALTER TABLE diagrammodelarchimateobject MODIFY parent VARCHAR(100) NOT NULL;
+>
+>ALTER TABLE diagrammodelarchimateobject MODIFY archimateelementid VARCHAR(50) NOT NULL;
 >
 >ALTER TABLE diagrammodelreference MODIFY id VARCHAR(50) NOT NULL;
 >
