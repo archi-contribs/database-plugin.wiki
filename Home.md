@@ -11,4 +11,4 @@ It allows to _**store models into a central repository**_ and is available for A
 * Allow to search for models containing a specific component (element, relation or property)
 * Provides two modes : a standalone mode where each model sits in its own Archi container, and a shared mode where models sit in a subfolder of a common container, allowing to copy, move or even share components between models.
 
-Please consult the others pages of the wiki for more information.
+Please consult the other pages of the wiki for more information.
