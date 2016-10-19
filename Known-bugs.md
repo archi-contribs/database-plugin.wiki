@@ -1,3 +1,0 @@
-The version 11 has got the following known bugs:
-* The filter on the import window generates error messages and does not work anymore. It needs to be completely rewritten.
-* Archi 4 models containing relationships to or from another relationship cannot be exported into a Neo4j database as it does not support relationships on relationships. Nevertheless, they can be exported in a relational database (MySQL, PostGreSQL, Oracle, SQLite) as in those databases, relationships are stored in standard tables.
