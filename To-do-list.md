@@ -1,0 +1,13 @@
+A lot of things still need to be done on the plugin, including:
+* Show a summary tabItem on the import/export window that gives statistics on the cumulated elements imported or exported
+* Add an option in the preferences to automatically focus on the active tabItem
+* Add a progressbar when resolving dependencies between models as the time needed increases with the number of models
+* In shared mode, allow to add models afterwards rather to import them all at the same time
+* Load all properties in one single SELECT request and index them in a hashmap to save few seconds at import time
+* Add an option in the preferences to continue to import despite issues
+* Add an option in the preferences to not rollback in case of an issue during the export
+* Replace some dynamic variables with static ones to reduce memory allocation and garbage collector in order to decrease the memory consumption
+* Implement a real database management system (datamodel creation, datamodel update when updating plugin, backup, restore, copy all versions of a model to a second database, ...)
+* Move the Delete and Change ID options to the database management window
+* Check if the user has got insert and update rights before exporting (to avoid technical error messages)
+* Add a reservation lock (kind of check-in / check-out)
