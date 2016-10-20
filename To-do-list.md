@@ -11,3 +11,4 @@ A lot of things still need to be done on the plugin, including:
 * Move the Delete and Change ID options to the database management window
 * Check if the user has got insert and update rights before exporting (to avoid technical error messages)
 * Add a reservation lock (kind of check-in / check-out)
+* Add Active Directory / LDAP integration
