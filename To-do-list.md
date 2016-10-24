@@ -1,4 +1,6 @@
 A lot of things still need to be done on the plugin, including:
+* Support more database brands
+* Add ODBC support
 * Show a summary tabItem on the import/export window that gives statistics on the cumulated elements imported or exported
 * Add an option in the preferences to automatically focus on the active tabItem
 * Add a progressbar when resolving dependencies between models as the time needed increases with the number of models
