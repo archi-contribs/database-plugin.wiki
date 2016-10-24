@@ -9,6 +9,7 @@ A lot of things still need to be done on the plugin, including:
 * Add an option in the preferences to continue to import despite issues
 * Add an option in the preferences to not rollback in case of an issue during the export
 * Replace some dynamic variables with static ones to reduce memory allocation and garbage collector in order to decrease the memory consumption
+* Add an option in the preferences to export only the model componenents (not the diagrams) especially in graph (Neo4j) databases
 * Implement a real database management system (datamodel creation, datamodel update when updating plugin, backup, restore, copy all versions of a model to a second database, ...)
 * Move the Delete and Change ID options to the database management window
 * Check if the user has got insert and update rights before exporting (to avoid technical error messages)
