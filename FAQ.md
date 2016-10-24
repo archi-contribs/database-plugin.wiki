@@ -213,3 +213,5 @@ Archi 3.1 needs to be patched to allow the plugin to access images.
 You need to download the **_com.archimatetool.editor.jar_** file to Archi's **_plugins/com.archimatetool.editor_3.3.1.201510051010_** folder.
 
 Bounce Archi and the plugin will then have access to your models images.
+## * I launched an import (or an export) that takes a very long time. Is it possible to cancel it ?
+Even I do not recommend it, it is possible to cancel an import (or an export) by closing the import or the export window, using the red cross at the top right corner.
