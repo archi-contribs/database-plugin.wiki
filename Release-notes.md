@@ -11,7 +11,6 @@
 * Change JDBC mode to auto-commit to avoid reset each time a select fails
 * Correct a bug in the Neo4j model import (properties are case sensitive)
 * Correct a bug in the Sketch import
-* Column "parent" of database table "connection" removed as it was redundant with column "source"
 * Add colored icons on tabItem titles to summarize their status
 * Add table "archidatabaseplugin" to distinguish databases configured with Archi 3 or Archi 4 datamodels
 * Use of CLOB for key text fields (name, description, ...)
