@@ -12,3 +12,4 @@ A lot of things still need to be done on the plugin, including:
 * Check if the user has got insert and update rights before exporting (to avoid technical error messages)
 * Add a reservation lock (kind of check-in / check-out)
 * Add Active Directory / LDAP integration
+* Rewrite the Neo4j requests as they are very slow and not really adapted to a graph database
