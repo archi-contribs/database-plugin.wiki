@@ -13,3 +13,4 @@ A lot of things still need to be done on the plugin, including:
 * Add a reservation lock (kind of check-in / check-out)
 * Add Active Directory / LDAP integration
 * Rewrite the Neo4j requests as they are very slow and not really adapted to a graph database
+* Calculate an estimated remaining time to the export and import progress bar
