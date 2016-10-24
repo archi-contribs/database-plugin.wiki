@@ -206,3 +206,10 @@ The following requests may be run against your database:
 >etc ...
 
 Some other VARCHAR columns have been reduced in size like font, fontcolor, linecolor, ...
+***
+## * The export popup is stuck with "Please wait while exporting images ..." message. What happens ?
+Archi 3.1 needs to be patched to allow the plugin to access images.
+
+You need to download the **_com.archimatetool.editor.jar_** file to Archi's **_plugins/com.archimatetool.editor_3.3.1.201510051010_** folder.
+
+Bounce Archi and the plugin will then have access to your models images.
