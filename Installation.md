@@ -18,7 +18,7 @@ The plugins requires a database connection to store the models.
 
 We provide scripts able to ease the database structure creation for all the relational database brands managed by the plugin : 
 * create tables (**MySQL**).sql
-* Oracle
+* create tables (**Oracle**).sql
 * create tables (**PostGreSQL**).sql
 * create tables (**SQLite**).sql
 
