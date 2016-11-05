@@ -16,10 +16,11 @@ This patch is not necessary if you are using Archi version 3.3.2 or earlier as i
 # Database
 The plugins requires a database connection to store the models.
 
-We provide scripts able to ease the database structure creation for all the relational database brands managed by the plugin :
-* MySQL
+We provide scripts able to ease the database structure creation for all the relational database brands managed by the plugin : 
+* create tables (**MySQL**).sql
 * Oracle
-* PostGreSQL
-* SQLite
+* create tables (**PostGreSQL**).sql
+* create tables (**SQLite**).sql
 
-The plugin is also able to handle a graph database (Neo4j) but this database does not need to be initialized.
+The plugin is also able to handle a graph database : 
+* create node (**neo4j**).cql
