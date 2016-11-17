@@ -1,6 +1,6 @@
 ### v0.12b (16/11/2016)
 * solve library dependencies (Archi 4 plugin)
-* corect an import request for Neo4j databases
+* correct an import request for Neo4j databases
 
 ### v0.12 (24/10/2016)
 * Add column "diagrammodelid" to table "diagrammodelreference"
