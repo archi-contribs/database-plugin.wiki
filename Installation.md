@@ -17,6 +17,7 @@ This patch is not necessary if you are using Archi version 3.3.2 or earlier as i
 The plugins requires a database connection to store the models.
 
 We provide scripts able to ease the database structure creation for all the relational database brands managed by the plugin : 
+* create tables (**Microsoft SQL Server**).sql
 * create tables (**MySQL**).sql
 * create tables (**Oracle**).sql
 * create tables (**PostGreSQL**).sql
