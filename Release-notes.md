@@ -1,3 +1,10 @@
+### v0.13.0 (23/11/2016)
+* add Microsoft SQL Server support
+
+### v0.12.2 (21/11/2016)
+* fix folder count error when exporting project in shared mode
+* correct bug causing release note being not saved in the database
+
 ### v0.12b (16/11/2016)
 * solve library dependencies (Archi 4 plugin)
 * correct an import request for Neo4j databases
