@@ -5,7 +5,7 @@ The plugin allows to set preferences using the Archi _**Edit menu / Preferences*
 
 You may enter your database connection information :
 * _**Name**_ : this is a label you may give to your connection
-* _**Driver**_ : a dropdown list allows you to select the driver that will be used to connect to the database. So far, the following are supported : MySQL, Oracle, PostGreSQL, SQLite and Neo4j).
+* _**Driver**_ : a dropdown list allows you to select the driver that will be used to connect to the database. So far, the following are supported : MS SQL, MySQL, Oracle, PostGreSQL, SQLite and Neo4j).
 * _**Server**_ : the IP address or DNS name of the server which hosts your database.
 * _**Port**_ : the TCP port your daatbase listens to
 * _**Database**_ : the database name
