@@ -1,3 +1,7 @@
+### v1.0 (09/12/2016)
+* remove the support of Oracle databases that does not work
+* Refuse to export a shared model when elements exist outside its model's subfolder
+
 ### v0.13.0 (23/11/2016)
 * add Microsoft SQL Server support
 
