@@ -9,6 +9,8 @@ It allows to _**store models into a central repository**_ and is available for A
 * Keep an history of all the model versions and (allow to retrieve a former version)
 * Keeps statistics about models
 * Allow to search for models containing a specific component (element, relation or property)
-* Provides two modes : a standalone mode where each model sits in its own Archi container, and a shared mode where models sit in a subfolder of a common container, allowing to copy, move or even share components between models.
+* Provides two modes : 
+ * a **standalone mode** where each model sits in its own Archi container
+ * a **shared mode** where models sit in a subfolder of a common container, allowing to copy and move components between them. In this mode, you need to pay a lot of attention to keep the coherence of your models.
 
 Please consult the other pages of the wiki for more information.
