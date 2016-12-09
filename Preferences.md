@@ -5,9 +5,9 @@ The plugin allows to set preferences using the Archi _**Edit menu / Preferences*
 
 You may enter your database connection information :
 * _**Name**_ : this is a label you may give to your connection
-* _**Driver**_ : a dropdown list allows you to select the driver that will be used to connect to the database. So far, the following are supported : MS SQL, MySQL, Oracle, PostGreSQL, SQLite and Neo4j).
+* _**Driver**_ : a dropdown list allows you to select the driver that will be used to connect to the database. So far, the following are supported : MS SQL, MySQL, PostGreSQL, SQLite and Neo4j).
 * _**Server**_ : the IP address or DNS name of the server which hosts your database.
-* _**Port**_ : the TCP port your daatbase listens to
+* _**Port**_ : the TCP port your database listens to
 * _**Database**_ : the database name
 * _**Username**_ : the username used to connect to the database
 * _**Password**_ : the users's password
@@ -16,8 +16,8 @@ In case of a SQLite database, the db path must be given in the server cell. The 
 
 ## Default import mode
 You may select the default import mode :
-* _**Standalone**_ : models will be imported on their own, meaning each of them will be imported as an Archi model. This mode is the standard Archi mode where each model is independant of the others.
-* _**Shared**_ : models will be imported as projects, meaning each of them will be imported in a subfolder of a shared model container. This mode allows (or rather will allow when the plugin is finished) to copy or move components from a project to another or even reference components from a projet into another project.
+* _**Standalone**_ : models will be imported on their own, meaning each of them will be imported as an Archi model. This mode is the standard Archi mode where each model is independent of the others.
+* _**Shared**_ : models will be imported as projects, meaning each of them will be imported in a subfolder of a shared model container. This mode allows (or rather will allow when the plugin is finished) to copy or move components from a project to another or even reference components from a project into another project.
 
 Of course, this mode can be changed during the import process.
 
@@ -30,7 +30,7 @@ You may choose to :
 * _**Do not show up**_ : no progress windows is shown up at all.
 
 # Debug
-You shouldn't need to require debugging information but they are accessible on Archi console. It is a very simple mecanism which allow to select the level of required information :
+You shouldn't need to require debugging information but they are accessible on Archi console. It is a very simple mechanism which allow to select the level of required information :
 * _**debug main methods**_ : prints a line when entering and leaving important methods
 * _**debug secondary methods**_ : prints a line when entering and leaving non important methods
 * _**debug variables**_ : prints a line with some variable values
