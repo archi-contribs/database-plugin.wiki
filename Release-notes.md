@@ -1,3 +1,6 @@
+### v1.0.1 (09/01/2017)
+* correct bug preventing to export a canvas embeded in a sketch or another canvas
+
 ### v1.0 (09/12/2016)
 * remove the support of Oracle databases that does not work
 * Refuse to export a shared model when elements exist outside its model's subfolder
