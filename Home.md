@@ -11,4 +11,6 @@ It allows to _**store models into a central repository**_ and is available for A
  * a **standalone mode** that is similar to the .archimate file behaviour (the lastest export defines the latest version of all components). This mode is adapted when models are edited by a single person at a time.
  * a **collaborative mode** that is adapted when several people are working on the same components at a time (exports are to been seen a synchronisation).
 
+![database plugin](https://user-images.githubusercontent.com/9281982/39528793-5d1eb15c-4e25-11e8-837a-696fd547c60c.png)
+
 Please consult the other pages of the wiki for more information.
